@@ -6,7 +6,7 @@ Android Volley example to load data using a .json feed, having as an option load
 
 
 
-You can create an online .json tu use this applicacion with http://www.json-generator.com/ by [Vazha Omanashvili](http://rainum.me/)
+You can create an online .json tu use this applicacion with http://www.json-generator.com/ by [Vazha Omanashvili](http://rainum.me/), this is a sample of the .json structured required by this application:
 
 
 `{`
@@ -33,6 +33,7 @@ You can create an online .json tu use this applicacion with http://www.json-gene
 		`"date": "MARCH 27, 2017"`
 	`}]`
 `}`
+
 
 
 ![](https://i.stack.imgur.com/VPeJL.png)
